@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-759232fa0b86b84cb2931155628a3b47.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-078b1a7e4c03c8fac7886304e7163184.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -195,7 +195,7 @@ ul.task-list li input[type="checkbox"] {
      The base/site/full/academic renders never set `tailored`. Driver: cv/render-tailored.sh -->
 <section id="summary-1" class="level2">
 <h2 class="anchored" data-anchor-id="summary-1">Summary</h2>
-<p>PhD student in Health Economics at USC with industry HEOR experience in both pharmaceutical and consulting companies and multiple first-author peer-reviewed publications in health economics, health policy, and epidemiology. Applied depth in health-economic modeling (cost-effectiveness, cost-utility, and budget-impact models, value-of-information analysis), real-world evidence and causal inference, HTA and reimbursement pathways, and AI integration in HEOR applications, with disease-area work in oncology, infectious disease, cardiometabolic and chronic disease, and rare pediatric conditions.</p>
+<p>PhD student in Health Economics at USC with industry HEOR experience in both pharmaceutical and consulting companies and multiple first-author peer-reviewed publications in health economics, health policy, and epidemiology. Applied depth across three core areas: health-economic modeling and decision theory (cost-effectiveness, cost-utility, budget-impact, GRACE, microsimulation, and value-of-information analysis), real-world evidence and causal inference (SEER-Medicare, MEPS, target trial emulation, and quantitative bias analysis), and reproducible AI-assisted HEOR quality-control engineering, with disease-area work across oncology, infectious disease, cardiometabolic and chronic disease, and rare pediatric conditions.</p>
 </section>
 <section id="education" class="level2">
 <h2 class="anchored" data-anchor-id="education">Education</h2>
@@ -212,14 +212,14 @@ ul.task-list li input[type="checkbox"] {
 <section id="skills" class="level2">
 <h2 class="anchored" data-anchor-id="skills">Skills</h2>
 <ul>
-<li><strong>Health Economic Modeling:</strong> Cost-effectiveness and cost-utility analysis, Markov cohort models, partitioned survival models, decision-tree models, microsimulation models, budget impact analysis, extended cost-effectiveness analysis, deterministic and probabilistic sensitivity analysis, value-of-information analysis</li>
+<li><strong>Health Economic Modeling:</strong> Cost-effectiveness and cost-utility analysis, Generalized Risk-Adjusted Cost-Effectiveness (GRACE), Markov cohort models, partitioned survival models, decision-tree models, discrete-time microsimulation, budget impact analysis, extended cost-effectiveness analysis, deterministic and probabilistic sensitivity analysis, model calibration and validation, value-of-information analysis (EVPI, EVSI, ENBS), Bayesian power priors, Shapley value attribution</li>
+<li><strong>Causal Inference and Real-World Evidence:</strong> Target trial emulation (clone-censor-weight IPCW, TMLE), difference-in-differences, fixed-effects panel models, propensity score matching, marginal structural models, Kaplan-Meier IPD reconstruction, quantitative bias analysis (E-values), administrative claims and complex survey analysis (SEER-Medicare, MEPS, NHANES), quantile regression</li>
 <li><strong>AI-Integrated HEOR:</strong> AI-assisted quality control of health economic models, large language model (LLM) review workflow and evaluation design, benchmark construction, systematic evaluation of LLM review performance, human-in-the-loop process design</li>
 <li><strong>AI System Design and Reliability:</strong> Agentic system design across the tool, context, and prompt layers, context engineering, prompt engineering, failure-mode analysis for production AI systems, silent-failure detection and explicit unable-to-verify escalation to human reviewers, prompt-injection mitigation (untrusted model inputs treated as data, not instructions)</li>
 <li><strong>Machine Learning and Statistical Modeling:</strong> Supervised machine learning, nested resampling and cross-validation, Bayesian hyperparameter optimization, algorithmic fairness evaluation, Bayesian mathematical modeling</li>
-<li><strong>Causal Inference and Real-World Evidence:</strong> Difference-in-differences, fixed-effects panel models, propensity score matching, marginal structural models, complex survey data analysis (MEPS, NHANES), quantile regression, quantitative bias analysis</li>
-<li><strong>HTA and Evidence Review:</strong> Health technology assessment and reimbursement pathways, Delphi panel methods, systematic and scoping reviews, model verification, validation, and calibration</li>
-<li><strong>Programming and Tools:</strong> R, Python, Stata, SAS, SQL, Stan, Julia, TreeAge, Excel-based health economic modeling, Git, reproducible analysis pipelines</li>
-<li><strong>Disease Areas:</strong> Infectious disease (syphilis, congenital syphilis, HIV and PrEP), oncology, cardiometabolic and chronic disease, pediatric neuroimmune conditions (PANS/PANDAS), dermatology, chronic respiratory disease</li>
+<li><strong>HTA and Evidence Review:</strong> Health technology assessment and reimbursement pathways (accelerated approval, coverage with evidence development, AMNOG, value-based insurance design), Delphi panel methods, systematic and scoping reviews, model verification, validation, and calibration</li>
+<li><strong>Programming and Tools:</strong> R (renv), Python (uv), Stata, SAS, SQL, Stan, Julia, TreeAge, Excel-based health economic modeling, Quarto, Shinylive, Git, reproducible analysis pipelines</li>
+<li><strong>Disease Areas:</strong> Oncology (acute myeloid leukemia, lung, breast, colorectal, and urothelial cancers), infectious disease (syphilis, congenital syphilis, HIV and PrEP), cardiometabolic and chronic disease, pediatric neuroimmune conditions (PANS/PANDAS), dermatology, chronic respiratory disease</li>
 </ul>
 </section>
 <section id="professional-experience" class="level2">
@@ -227,19 +227,20 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Merck</strong><br>
 <strong>Health Economics Intern, 2026 Future Talent Program</strong> <span class="cvr">Jun 2026 – Aug 2026</span></p>
 <ul>
-<li>Built an AI-assisted quality-control (QC) workflow for Excel-based health economic models, including cost-effectiveness and budget-impact models with Markov, partitioned-survival, and decision-tree structures.</li>
-<li>Translated hands-on modeling and QC experience into AI-executable review checks covering the full model lifecycle, from structure and parameter sourcing through the calculation engine, base-case results, and uncertainty analysis to transparency and documentation, prioritized by the failure modes that most often break economic models.</li>
-<li>Established a reviewer-facing standard operating procedure built on an evidence-backed, source-traced, multi-agent review framework, with a human-in-the-loop design that reserves scoping, finding adjudication, and final accountability for the reviewer, requires an explicit unable-to-verify signal in place of a silent pass whenever a check exceeds AI capability, and treats all workbook content as data under review rather than instructions to be followed.</li>
-<li>Designed and executed a systematic performance evaluation of the workflow, specifying the evaluation plan and metrics, assembling an evaluation benchmark from existing model assets, and building a health-economic-model knowledge base to support the review checks.</li>
+<li>Built an AI-assisted quality-control (QC) workflow for Excel-based health economic models, covering cost-effectiveness and budget-impact models with Markov, partitioned-survival, and decision-tree structures.</li>
+<li>Translated hands-on modeling and QC expertise into AI-executable review checks across the full model lifecycle, from model structure and parameter sourcing through calculation engines, base-case outputs, uncertainty analyses, and transparency, prioritized by recurring economic-model failure modes.</li>
+<li>Authored a reviewer-facing standard operating procedure grounded in a source-traced, multi-agent review architecture with human-in-the-loop governance that keeps scoping, adjudication, and final accountability with the reviewer.</li>
+<li>Engineered reliability and security guardrails requiring explicit unable-to-verify escalation instead of silent passes whenever a check exceeds AI capability and treating all workbook content as untrusted data under review rather than instructions.</li>
+<li>Designed and executed a systematic workflow evaluation, defining benchmark metrics, assembling an evaluation suite from existing model assets, and building a structured health-economic-model knowledge base.</li>
 </ul>
 <p><strong>Stratevi</strong><br>
 <strong>Summer Intern</strong> <span class="cvr">Jun 2025 – Aug 2025</span></p>
 <ul>
-<li>Performed quality control (QC) of Excel-based economic models from a U.S. payer perspective, including a cost-effectiveness model for a surgical dermatology intervention as well as disease burden and early cost-effectiveness models in cardiovascular disease.</li>
-<li>Conducted real-world data analysis in R for an oncology targeted therapy, constructing the study cohort and deriving treatment patterns, adherence, discontinuation reasons, and time-to-event outcomes for the study report.</li>
-<li>Reviewed the statistical analysis plan for a longitudinal real-world study in chronic respiratory disease, drafted a real-world evidence proposal using propensity score matching for indirect treatment comparison, and delivered a targeted literature review on unmet need and disease burden in stroke prevention in atrial fibrillation.</li>
-<li>Developed internal market access reference materials on the German AMNOG pathway, covering the healthcare system, regulatory and health technology assessment procedures, and pricing and reimbursement mechanisms, and contributed to an Anatomical Therapeutic Chemical (ATC) classification submission to the World Health Organization through precedent analysis, dossier drafting, and quality assurance.</li>
-<li>Drafted internal best-practice guidance for designing and implementing Delphi panel studies, and built and maintained internal R and Python repositories of open-source cost-effectiveness models with data and code sources integrated and executability verified.</li>
+<li>Performed U.S. payer-perspective quality control (QC) on Excel-based economic models, including a surgical dermatology cost-effectiveness model and cardiovascular disease burden and early cost-effectiveness models.</li>
+<li>Conducted real-world data analysis in R for an oncology targeted therapy, building the analytic cohort and estimating treatment patterns, adherence, discontinuation reasons, and time-to-event outcomes for the study report.</li>
+<li>Reviewed the statistical analysis plan for a longitudinal real-world study in chronic respiratory disease, drafted a propensity-score-matched real-world indirect treatment comparison proposal, and delivered a targeted literature review on unmet need and disease burden in stroke prevention for atrial fibrillation.</li>
+<li>Developed internal market access reference guides on Germany’s AMNOG pathway covering HTA procedures, pricing, and reimbursement, and contributed precedent analysis, dossier drafting, and quality assurance to a WHO Anatomical Therapeutic Chemical (ATC) classification submission.</li>
+<li>Authored internal best-practice guidance for Delphi panel design and maintained internal R and Python repositories of open-source cost-effectiveness models with integrated sources and verified executability.</li>
 </ul>
 <p><strong>Harvard T.H. Chan School of Public Health</strong><br>
 <strong>Teaching Assistant</strong> <span class="cvr">Jan 2024 – May 2024</span></p>
@@ -265,12 +266,47 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Leonard D. Schaeffer Center for Health Policy &amp; Economics,</strong><br>
 <strong>University of Southern California</strong><br>
 <strong><em>Research Assistant</em></strong></p>
-<p><u>Project:</u> Cost-Effectiveness and Budget Impact of IVIG versus <span class="cvr">Jan 2026 – Present</span><br>
+<p><u>Project:</u> Two Decisions After a Single-Arm Accelerated Approval <span class="cvr">2026 – Present</span><br>
+(Dissertation)</p>
+<ul>
+<li>Formulated a two-stage decision-theoretic model of FDA accelerated approval and confirmatory conversion after a single-arm trial, analyzing manufacturer selection of confirmatory evidence designs (randomized trial alone, external control, or target trial emulation) under Nash-bargained pricing and published bias priors.</li>
+<li>Completed analytical proofs and sensitivity derivations, and implementing calibrated numerical and Monte Carlo verification workflows in Python (uv).</li>
+</ul>
+<p><u>Project:</u> Target Trial Emulation of Confirmatory Oncology Efficacy <span class="cvr">2026 – Present</span><br>
+and Real-World Utilization After Accelerated Approval (Dissertation)</p>
+<ul>
+<li>Designing a target trial emulation of VIALE-A (venetoclax plus azacitidine versus azacitidine in newly diagnosed acute myeloid leukemia unfit for intensive induction) between accelerated approval and regular conversion using real-world clinical and administrative claims data.</li>
+<li>Specifying a 7-day clone-censor-weight inverse-probability-of-censoring protocol with targeted maximum likelihood estimation (TMLE) robustness checks, E-value and quantitative bias analysis for unmeasured cytogenetic risk, and real-world dose, duration, and cost characterization in R (renv). Study design and protocol in progress.</li>
+</ul>
+<p><u>Project:</u> Lifecycle Cost-Effectiveness and Budget-Impact Modeling <span class="cvr">2026 – Present</span><br>
+at Accelerated Approval and Conversion (Dissertation)</p>
+<ul>
+<li>Designing paired, date-specific cost-utility, budget-impact, and Generalized Risk-Adjusted Cost-Effectiveness (GRACE) decision models at accelerated approval and confirmatory conversion across contrasting oncology cases (acute myeloid leukemia and post-platinum urothelial carcinoma).</li>
+<li>Specifying Bayesian bias-mixture evidence synthesis, US reference pricing (wholesale acquisition cost and statutory Medicare 106% average sales price), and stepwise plus Shapley-value attribution of post-approval evidence changes across R (renv), Excel parity models, and Python. Model design and specification in progress.</li>
+</ul>
+<p><u>Project:</u> Value of Information Allocation Using Shapley Value <span class="cvr">Nov 2026 – Present</span><br>
+Methodology</p>
+<ul>
+<li>Developing a standalone decision-analytic methodology applying Shapley value attribution to value-of-information analysis, decomposing expected value of sample information and expected net benefit of sampling across study data components and decision-model parameters.</li>
+<li>Building reproducible simulation workflows in Python (uv) and R (renv). Manuscript in preparation.</li>
+</ul>
+<p><u>Project:</u> Economic Value of Specialty Palliative Care in Advanced <span class="cvr">Sep 2026 – Present</span><br>
+Cancer</p>
+<ul>
+<li>Contributing to a multi-cancer real-world evidence and health-economic evaluation of outpatient specialty palliative care modalities and value-based insurance design across advanced breast, colorectal, and lung cancers from a societal perspective, incorporating severity-adjusted valuation and family spillover effects.</li>
+<li>Developing and reviewing SEER-Medicare real-world cohort extraction pipelines in SAS alongside discrete-time state-transition microsimulation, machine-learning transition-probability estimation, and split-sample calibration and validation workflows in R. Analysis in progress.</li>
+</ul>
+<p><u>Project:</u> Presumptive Eligibility for Hospital Charity Care: An <span class="cvr">Jul 2026 – Present</span><br>
+Economic Evaluation to Inform California AB 1312 Implementation</p>
+<ul>
+<li>Developed a calibrated decision-tree economic evaluation comparing presumptive eligibility screening against manual charity-care review for California AB 1312 implementation using public California HCAI hospital financial disclosures.</li>
+<li>Built reproducible sensitivity analyses, calibration documentation, and an interactive evaluation workflow in R (renv). Manuscript in preparation.</li>
+</ul>
+<p><u>Project:</u> Cost-Effectiveness and Budget Impact of IVIG Versus <span class="cvr">Jan 2026 – Present</span><br>
 Corticosteroids for Moderate-to-Severe Pediatric PANS/PANDAS</p>
 <ul>
-<li>Developed a Markov cohort model in R estimating ICERs and net monetary benefit for IVIG versus corticosteroids alone from Medicaid and societal perspectives, with probabilistic sensitivity and budget impact analyses.</li>
-<li>Built a renv-locked, fully reproducible analysis pipeline with automated validation.</li>
-<li>Manuscript in preparation targeting Value in Health.</li>
+<li>Developed a 10-year monthly Markov cohort model in R estimating ICERs, net monetary benefit, and Generalized Risk-Adjusted Cost-Effectiveness (GRACE) for intravenous immunoglobulin versus corticosteroids alone from US Medicaid payer and societal perspectives, with probabilistic sensitivity and budget-impact analyses.</li>
+<li>Built an renv-locked, fully reproducible analysis pipeline with automated validation. Manuscript in preparation.</li>
 </ul>
 <p><u>Project:</u> Waiting for Trial Evidence or Using Real-World Evidence: <span class="cvr">Dec 2025 – Oct 2026</span><br>
 Trade-Offs for Coverage with Evidence Development</p>
@@ -279,19 +315,19 @@ Trade-Offs for Coverage with Evidence Development</p>
 <li>Characterized the threshold using quantitative bias analysis and sensitivity analyses on timing advantage and trial cost in Python simulation.</li>
 <li>Published in PharmacoEconomics (2026).</li>
 </ul>
-<p><u>Project:</u> The Differential Impact of Family-Level Multimorbidity on <span class="cvr">Aug 2024 – Present</span><br>
-Financial Hardship by Insurance Status: Evidence from MEPS 2018–2023</p>
+<p><u>Project:</u> Household Multimorbidity, Insurance Type, and Financial <span class="cvr">Aug 2024 – Present</span><br>
+Hardship: Evidence from MEPS 2018–2024</p>
 <ul>
-<li>Analyzed the 2018–2023 Medical Expenditure Panel Survey (about 67,000 family-years) to estimate how family-level multimorbidity relates to financial hardship, including high out-of-pocket burden, medical debt, and cost-related barriers to care, across private, public, and uninsured coverage.</li>
-<li>Built the primary analysis pipeline in Stata with R for publication-ready tables and figures, using survey-weighted probability models with year and panel fixed effects.</li>
-<li>Manuscript under revision.</li>
+<li>Analyzed the 2018–2024 Medical Expenditure Panel Survey (75,484 US households) to estimate how household multimorbidity relates to catastrophic health expenditure, medical debt, and cost-related barriers to care across private, public, and uninsured coverage.</li>
+<li>Built the primary estimation pipeline in Stata with R for publication-ready tables and figures, using survey-weighted probability models with year and panel fixed effects and coverage-concordant sensitivity analyses.</li>
+<li>Manuscript under review.</li>
 </ul>
 <p><u>Project:</u> Evaluating Policy Options for New Treatments Under <span class="cvr">Aug 2024 – Apr 2026</span><br>
 Uncertain External Evidence</p>
 <ul>
-<li>Designed a novel conceptual diagram to compare policy options on new treatment with external evidence, from never granted without a local trial, delayed access pending a local trial, immediate access without a local trial, and immediate access while awaiting a local trial.</li>
-<li>Developed a partitioned survival model to estimate the monetary values from the combination of sintilimab and chemotherapy or the chemotherapy only for treating first-line locally advanced or metastatic nonsquamous non-small-cell lung cancer to illustrate the conceptual diagram.</li>
-<li>Employed Python to compute the expected value of perfect information (EVPI), the expected value of sample information (EVSI), and the expected net benefit of sampling (ENBS) using a two-level double-loop Monte Carlo approach, comparing the expected monetary benefits of four policy options.</li>
+<li>Designed a conceptual decision framework comparing four regulatory and coverage policy options for new treatments supported by uncertain external clinical evidence.</li>
+<li>Built a partitioned survival model evaluating sintilimab plus chemotherapy versus chemotherapy alone in first-line nonsquamous non-small-cell lung cancer.</li>
+<li>Implemented two-level double-loop Monte Carlo EVPI, EVSI, and ENBS simulations with Bayesian power priors in Python to compare expected population net benefit across policy options.</li>
 <li>Published in Value in Health (2026).</li>
 </ul>
 <p><strong>Harvard T.H. Chan School of Public Health</strong><br>
@@ -384,21 +420,32 @@ Elementary Schools</p>
 </ol>
 </section>
 </section>
+<section id="working-papers-work-in-progress" class="level2">
+<h2 class="anchored" data-anchor-id="working-papers-work-in-progress">Working Papers &amp; Work in Progress</h2>
+<ol type="1">
+<li><p><strong>Liang Y</strong>, Jiang C, Hu X, Jiao B. Household Multimorbidity, Insurance Type, and Financial Hardship. <em>Manuscript under review.</em></p></li>
+<li><p><strong>Liang Y</strong>. Cost-Effectiveness and Budget Impact of Intravenous Immunoglobulin Versus Corticosteroids for Moderate-to-Severe Pediatric Acute-Onset Neuropsychiatric Syndrome. <em>Manuscript in preparation.</em></p></li>
+<li><p>Two Decisions After a Single-Arm Accelerated Approval. <em>Dissertation essay. Theoretical analysis complete, simulation in progress.</em></p></li>
+<li><p>Value of Information Allocation Using Shapley Value Methodology. <em>Standalone methodology paper. Framework and manuscript in preparation.</em></p></li>
+<li><p>Target Trial Emulation of Confirmatory Oncology Efficacy and Real-World Utilization After Accelerated Approval. <em>Dissertation essay. Study design and protocol in progress.</em></p></li>
+<li><p>Lifecycle Cost-Effectiveness and Budget-Impact Modeling at Accelerated Approval and Conversion. <em>Dissertation essay. Model design and specification in progress.</em></p></li>
+</ol>
+</section>
 <section id="conference-presentations" class="level2">
 <h2 class="anchored" data-anchor-id="conference-presentations">Conference Presentations</h2>
 <ol type="1">
-<li><p>Liang, Y., &amp; Jiao, B. (2026). The Differential Impact of Family-Level Multimorbidity on Financial Hardship by Insurance Status: Evidence from MEPS 2018–2023. <em>ISPOR 2026</em>, May 17–20, 2026, Philadelphia, PA. Value in Health, 29(S6), Abstract HPR68.</p></li>
-<li><p>Chen, J.*, Liang, Y.*, Hu, M., Verguet, S., &amp; Jiao, B. (2026). Catastrophic Health Expenditure Substantially Underestimates Financial Hardship in Households with Chronic Conditions. <em>ISPOR 2026</em>, May 17–20, 2026, Philadelphia, PA. Value in Health, 29(S6), Abstract HPR153. (*Equal contribution.)</p></li>
-<li><p>Liang, Y., Sheng, C., Luo, J., &amp; Chen, B. (2025). Evaluating Fairness Across Machine Learning Algorithms in Health Models Incorporating Race/Ethnicity as Predictors. <em>ISPOR 2025</em>, May 13–16, 2025, Montréal, QC, Canada. Value in Health, 28(S1), Abstract P14.</p></li>
-<li><p>Liang, Y., &amp; Jiao, B. (2025). Private Insurance May Fail to Protect Against Healthcare Financial Hardship: Evidence from the 2018 and 2019 Medical Expenditure Panel Survey. <em>ISPOR 2025</em>, May 13–16, 2025, Montréal, QC, Canada. Value in Health, 28(S1), Abstract HPR170.</p></li>
-<li><p>Liang, Y., Menzies, N., &amp; Rönn, M. (2025). Evolving Trends in Racial and Ethnic Disparities in Syphilis Prevalence Among People Who Are Pregnant in the United States, 2016–2023. <em>ISPOR 2025</em>, May 13–16, 2025, Montréal, QC, Canada. Value in Health, 28(S1), Abstract PT30.</p></li>
+<li><p>Liang, Y., &amp; Jiao, B. (2026). The Differential Impact of Family-Level Multimorbidity on Financial Hardship by Insurance Status: Evidence from MEPS 2018–2023. <em>ISPOR 2026</em>, May 17–20, 2026, Philadelphia, PA. Value in Health, 29(6), S220, Abstract HPR68. doi: <a href="https://doi.org/10.1016/j.jval.2026.03.1130">10.1016/j.jval.2026.03.1130</a>.</p></li>
+<li><p>Chen, J.*, Liang, Y.*, Hu, M., Verguet, S., &amp; Jiao, B. (2026). Catastrophic Health Expenditure Substantially Underestimates Financial Hardship in Households with Chronic Conditions. <em>ISPOR 2026</em>, May 17–20, 2026, Philadelphia, PA. Value in Health, 29(6), S235, Abstract HPR153. doi: <a href="https://doi.org/10.1016/j.jval.2026.03.1214">10.1016/j.jval.2026.03.1214</a>. (*Equal contribution.)</p></li>
+<li><p>Liang, Y., Sheng, C., Luo, J., &amp; Chen, B. (2025). Evaluating Fairness Across Machine Learning Algorithms in Health Models Incorporating Race/Ethnicity as Predictors. <em>ISPOR 2025</em>, May 13–16, 2025, Montréal, QC, Canada. Value in Health, 28(6), S10, Abstract P14. doi: <a href="https://doi.org/10.1016/j.jval.2025.04.021">10.1016/j.jval.2025.04.021</a>.</p></li>
+<li><p>Liang, Y., &amp; Jiao, B. (2025). Private Insurance May Fail to Protect Against Healthcare Financial Hardship: Evidence from the 2018 and 2019 Medical Expenditure Panel Survey. <em>ISPOR 2025</em>, May 13–16, 2025, Montréal, QC, Canada. Value in Health, 28(6), S224, Abstract HPR170. doi: <a href="https://doi.org/10.1016/j.jval.2025.04.893">10.1016/j.jval.2025.04.893</a>.</p></li>
+<li><p>Liang, Y., Menzies, N., &amp; Rönn, M. (2025). Evolving Trends in Racial and Ethnic Disparities in Syphilis Prevalence Among People Who Are Pregnant in the United States, 2016–2023. <em>ISPOR 2025</em>, May 13–16, 2025, Montréal, QC, Canada. Value in Health, 28(6), S193, Abstract PT30. doi: <a href="https://doi.org/10.1016/j.jval.2025.04.722">10.1016/j.jval.2025.04.722</a>.</p></li>
 <li><p>Liang, Y., &amp; Jiao, B. (2025). Leveraging External Clinical Evidence vs.&nbsp;Awaiting Local Confirmatory Trial: A Value of Information Approach. <em>The 2025 Western PharmacoEconomics (WPEC) Conference</em>, March 31 – April 2, 2025.</p></li>
 <li><p>Liang, Y., &amp; Jiao, B. (2025). Private Insurance May Fail to Protect Against Healthcare Financial Hardship: Evidence from the 2018 and 2019 Medical Expenditure Panel Survey. <em>The 2025 Western PharmacoEconomics (WPEC) Conference</em>, March 31 – April 2, 2025.</p></li>
 <li><p>Liang, Y., Menzies, N., &amp; Rönn, M. (2025). Evolving Trends in Racial and Ethnic Disparities in Syphilis Prevalence Among People Who Are Pregnant in the United States, 2016–2023. <em>The 2025 Western PharmacoEconomics (WPEC) Conference</em>, March 31 – April 2, 2025.</p></li>
 <li><p>Rönn, M., Liang, Y., Bronsard, M., Gift, T., Myles, R., Chesson, H., Menzies, N., Sabety, A., Hsu, K., &amp; Salomon, J. (2024). Contribution of Inequalities in Access and Quality of Prenatal Care to Congenital Syphilis Burden. <em>The 2024 STI Prevention Conference</em>, September 16–19, 2024, Atlanta, GA.</p></li>
-<li><p>Liang, Y., Sheng, C., &amp; Chen, S. Y. (2024). Racial and Ethnic Fairness in Risk Prediction Models for Cardiovascular Diseases Among US Adults. <em>ISPOR 2024</em>. Value in Health, 27(6), S3.</p></li>
-<li><p>Chen, P., &amp; Liang, Y. (2024). Optimization in Universal Health Coverage Design in South Africa Considering Both Health Outcomes and Health-Induced Poverty Outcomes. <em>ISPOR 2024</em>. Value in Health, 27(6), S219.</p></li>
-<li><p>Liang, Y., Lin, Y., &amp; Jiao, B. (2023). Divergent Impacts on Health and Economic Equity: The Community-Based Hypertension Care Program in Ghana. <em>The 45th Annual North American Meeting of the Society for Medical Decision Making</em>, October 22–25, 2023.</p></li>
+<li><p>Liang, Y., Sheng, C., &amp; Chen, S. Y. (2024). Racial and Ethnic Fairness in Risk Prediction Models for Cardiovascular Diseases Among US Adults. <em>ISPOR 2024</em>. Value in Health, 27(6), S3, Abstract P12. doi: <a href="https://doi.org/10.1016/j.jval.2024.03.038">10.1016/j.jval.2024.03.038</a>.</p></li>
+<li><p>Chen, P., &amp; Liang, Y. (2024). Optimization in Universal Health Coverage Design in South Africa Considering Both Health Outcomes and Health-Induced Poverty Outcomes. <em>ISPOR 2024</em>. Value in Health, 27(6), S219, Abstract HPR144. doi: <a href="https://doi.org/10.1016/j.jval.2024.03.2500">10.1016/j.jval.2024.03.2500</a>.</p></li>
+<li><p>Liang, Y., Lin, Y., &amp; Jiao, B. (2023). Divergent Impacts on Health and Economic Equity: The Community-Based Hypertension Care Program in Ghana. <em>The 45th Annual North American Meeting of the Society for Medical Decision Making</em>, October 22–25, 2023, Philadelphia, PA. Medical Decision Making, 44(3), NP18–NP19, Abstract 23868. doi: <a href="https://doi.org/10.1177/0272989x241236400">10.1177/0272989x241236400</a>.</p></li>
 </ol>
 </section>
 <section id="awards-honors" class="level2">
@@ -425,6 +472,7 @@ The Comprehensive Scholarship of Sichuan University for Undergraduates <span cla
 <p>Archives of Public Health <span class="cvr">1 manuscript</span><br>
 BMC Health Services Research <span class="cvr">3 manuscripts</span><br>
 BMC Public Health <span class="cvr">1 manuscript</span><br>
+Clinical Therapeutics <span class="cvr">1 manuscript</span><br>
 Epidemiologic Reviews <span class="cvr">1 manuscript</span><br>
 Health Economics Review <span class="cvr">1 manuscript</span><br>
 Health and Quality of Life Outcomes <span class="cvr">1 manuscript</span><br>
